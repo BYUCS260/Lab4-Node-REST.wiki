@@ -125,6 +125,14 @@ console.log(jsonresult);
 ```
         
   Run that to make sure it works, then you can take off your console.logs and add this line at the end (after your for loop is done) to finish it off:
-          ```res.status(200).json(jsonresult);```
+          
+```
+res.status(200).json(jsonresult);
+```
   
-Finally, test it with your weather.html (if you haven't this entire time), by simply changing the url from Dr. Clement's service to yours (which can simply be '../getcity?q=' if your weather.html is in the public folder).
+Finally, test it with your weather.html (if you haven't this entire time), by simply changing the url from Dr. Clement's service to yours (which can simply be 'getcity?q=' if your weather.html is in the public folder).
+```
+var url = "getcity?q="+$("#cityfield").val();
+  $.getJSON(url,function(data) {
+```
+
