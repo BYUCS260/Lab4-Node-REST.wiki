@@ -16,7 +16,7 @@ You ought to break this lab up into the following pieces:
 1. Find the cities that have the prefix given in the URL
 1. Send the JSON response back
 
-If you are working with the AWS EC2 MEAN Bitnami image, you already have node. If you are working on another server, then you will need to get <a href="https://nodejs.org">Node.js installed</a> and operating on your server, along with express (another server will also work, but it will probably be easier if you use AWS, and the TAs can help with AWS).
+If you dont have node.js working from the learning activities, then you will need to get <a href="https://nodejs.org">Node.js installed</a> and operating on your server, along with express.
 
 The following steps may help you in implementing your node.js service using express: 
 
@@ -32,6 +32,7 @@ The following steps may help you in implementing your node.js service using expr
   1. Those steps will run an express command to create the standard express directory set up, with most of the folders you'd need in a typical project. You can now start your server with the command:
 
 ```
+    export PORT=3000
     npm start
 ```
 
