@@ -131,7 +131,7 @@ console.log(jsonresult);
 res.status(200).json(jsonresult);
 ```
   
-Finally, test it with your weather.html (if you haven't this entire time), by simply changing the url from Dr. Clement's service to yours (which can simply be 'getcity?q=' if your weather.html is in the public folder).
+Finally, test it with the index.html and script.js from <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a>  (if you haven't this entire time), by simply changing the url from Dr. Clement's service to yours (which can simply be 'getcity?q=' if your weather.html is in the public folder).
 ```
 var url = "getcity?q="+$("#cityfield").val();
   $.getJSON(url,function(data) {
