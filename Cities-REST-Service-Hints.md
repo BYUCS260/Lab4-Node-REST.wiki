@@ -1,6 +1,6 @@
 # Hints for getting your RESTful Node.js service working
 
-In this lab you are asked to create a REST service that will return a list of cities that begin with a given prefix.  It should function in the same way as the <a href="http://bioresearch.byu.edu/cs260/jquery/getcity.cgi?q=P">service </a> you used for the jquery lab:
+In this lab you are asked to create a REST service that will return a list of cities that begin with a given prefix.  It should function in the same way as the <a href="http://bioresearch.byu.edu/cs260/jquery/getcity.cgi?q=P">service </a> you used for  <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a>:
 ```
 [
 {"city":"Price"},
