@@ -44,14 +44,14 @@ The following steps may help you in implementing your node.js service using expr
 
   1. Alright, so now you have a basic server... but what is it serving? Well, your server is defined in app.js, but that's pretty complicated and doesn't need to really be messed with for this simple introduction - the main things we'll be using are the public, routes, and views folders. 
 
-Now you'll want to adjust your routes so that your weather front-end is what is served when [SERVERURL]:3000/ is called
+Now you'll want to adjust your routes so that your front-end is what is served when [SERVERURL]:3000/ is called.
 First, open up 'routes' and then 'index.js'
 This page utilizes the express router set of functions, and so you'll need to edit the '/' route
-So, copy your weather.html file to the '[labfoldername]/public' folder
+So, copy your index.html and script.js file from <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a> to the '[labfoldername]/public' folder
 Then, replace the res.render line with:
 
 ```javascript
-    res.sendFile('weather.html', { root:  'public' });
+    res.sendFile('index.html', { root:  'public' });
 ```
 
 ##### Create a route for the getcity service
