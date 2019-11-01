@@ -132,8 +132,9 @@ res.status(200).json(jsonresult);
 ```
   
 Finally, test it with the index.html and script.js from <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a>  (if you haven't this entire time), by simply changing the url from the previous REST service to yours (which can simply be 'getcity?q=' if your index.html is in the public folder).
-```
+
+!(Only use if using JQuery)!
+``` 
 var url = "getcity?q="+$("#cityfield").val();
   $.getJSON(url,function(data) {
 ```
-
