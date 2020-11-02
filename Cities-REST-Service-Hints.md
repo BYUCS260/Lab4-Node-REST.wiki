@@ -1,6 +1,6 @@
 # Hints for getting your RESTful Node.js service working
 
-In this lab you are asked to create a REST service that will return a list of cities that begin with a given prefix.  It should function in the same way as the <a href="http://bioresearch.byu.edu/cs260/jquery/getcity.cgi?q=P">service </a> you used for  <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a>:
+In this lab you are asked to create a REST service that will return a list of cities that begin with a given prefix.  It should function in the same way as the <a href="http://bioresearch.byu.edu/cs260/jquery/getcity.cgi?q=P">service </a> you used for  <a href="https://github.com/BYUCS260/Vue-REST">"Avtivity V0: Vue-Rest"</a>:
 ```
 [
 {"city":"Price"},
@@ -47,7 +47,7 @@ The following steps may help you in implementing your node.js service using expr
 Now you'll want to adjust your routes so that your front-end is what is served when [SERVERURL]:3000/ is called.
 First, open up 'routes' and then 'index.js'
 This page utilizes the express router set of functions, and so you'll need to edit the '/' route
-So, copy your index.html and script.js file from <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a> to the '[labfoldername]/public' folder
+So, copy your index.html and script.js file from <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a> to the '[foldername]/public' folder
 Then, replace the res.render line with:
 
 ```javascript
@@ -131,10 +131,9 @@ console.log(jsonresult);
 res.status(200).json(jsonresult);
 ```
   
-Finally, test it with the index.html and script.js from <a href="https://github.com/BYUCS260/Vue-REST">"Activity V3: Vue with REST Calls"</a>  (if you haven't this entire time), by simply changing the url from the previous REST service to yours (which can simply be 'getcity?q=' if your index.html is in the public folder).
+Finally, test it with the index.html and script.js from <a href="https://github.com/BYUCS260/Vue-REST">"Avtivity V0: Vue-Rest"</a>  (if you haven't this entire time), by simply changing the url from the previous REST service to yours (which can simply be 'getcity?q=' if your index.html is in the public folder).
 
-!(Only use if using JQuery)!
 ``` 
-var url = "getcity?q="+$("#cityfield").val();
-  $.getJSON(url,function(data) {
+var url = "getcity.cgi?q=" + this.prefix;
+fetch(url) ...
 ```
