@@ -28,19 +28,15 @@ The following steps may help you in implementing your node.js service using expr
       cd [foldername]
       npm install
 ```
-
 1. Those steps will run an express command to create the standard express directory set up, with most of the folders you'd need in a typical project. You can now start your server with the command:
-
 ```
     export PORT=3000
     npm start
 ```
 1. Once you've started it, you can see what's currently being served by going to:
-
 ```
     [ServerURL]:3000/
 ```
-
 1. Alright, so now you have a basic server... but what is it serving? Well, your server is defined in app.js, but that's pretty complicated and doesn't need to really be messed with for this simple introduction - the main things we'll be using are the public, routes, and views folders. 
 
 Now you'll want to adjust your routes so that your front-end is what is served when [SERVERURL]:3000/ is called.
