@@ -21,7 +21,7 @@ If you dont have node.js working from the learning activities, then you will nee
 The following steps may help you in implementing your node.js service using express: 
 
 1. Create a basic server using <a href="http://expressjs.com/">express</a> that will do static files
-  1. Once you've got node and express installed on your server, it is very simple to get a basic server running. Change to the directory/folder you want to put your node lab folder in and then run the following commands: **If you're doing this right and you're working from your github classroom repository, the `express [foldername] -ejs` command was already run for you. So, your `git clone` would replace that.**
+1. Once you've got node and express installed on your server, it is very simple to get a basic server running. Change to the directory/folder you want to put your node lab folder in and then run the following commands: **If you're doing this right and you're working from your github classroom repository, the `express [foldername] -ejs` command was already run for you. So, your `git clone` would replace that.**
 
 ```bash
       express [foldername] -ejs
