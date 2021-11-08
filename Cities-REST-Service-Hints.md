@@ -28,6 +28,10 @@ The following steps may help you in implementing your node.js service using expr
       cd [foldername]
       npm install
 ```
+If you get an error when you run "express poki", you may need to change your node version.  Try moving to the Long Term Support version (16.13.0) with
+<pre>
+nvm install 16.13.0
+</pre>
 3. Those steps will run an express command to create the standard express directory set up, with most of the folders you'd need in a typical project. You can now start your server with the command:
 ```
     export PORT=3000
