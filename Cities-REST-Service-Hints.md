@@ -16,7 +16,7 @@ You ought to break this lab up into the following pieces:
 1. Find the cities that have the prefix given in the URL
 1. Send the JSON response back
 
-If you dont have node.js working from the learning activities, then you will need to get <a href="https://nodejs.org">Node.js installed</a> and operating on your server, along with express.
+If you don't have node.js working from the learning activities, then you will need to get <a href="https://nodejs.org">Node.js installed</a> and operating on your server, along with express.
 
 The following steps may help you in implementing your node.js service using express: 
 
@@ -28,9 +28,9 @@ The following steps may help you in implementing your node.js service using expr
       cd [foldername]
       npm install
 ```
-If you get an error when you run "express poki", you may need to change your node version.  Try moving to the Long Term Support version (16.13.0) with
+If you get an error when you run "express [foldername]", you may need to change your node version.  Try moving to the Long Term Support version with
 <pre>
-nvm install 16.13.0
+nvm install --lts
 </pre>
 3. Those steps will run an express command to create the standard express directory set up, with most of the folders you'd need in a typical project. You can now start your server with the command:
 ```
